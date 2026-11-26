@@ -1,67 +1,55 @@
 # CS50P Python Practice Sets
 
-Practice solutions and learning exercises from [CS50's Introduction to Programming with Python (CS50P)](https://cs50.harvard.edu/python/).
+A collection of Python exercises completed while studying [CS50's Introduction to Programming with Python (CS50P)](https://cs50.harvard.edu/python/). The programs explore core programming concepts through short, independent command-line exercises.
 
-This repository documents a progression through fundamental Python concepts, including variables, functions, conditionals, input handling, string manipulation, arithmetic, and formatted output.
+## Repository Contents
 
-## Repository Structure
-
-```text
-.
-├── conditionals/
-│   ├── deep_thought.py
-│   ├── extensions.py
-│   ├── home_federal_savings_bank.py
-│   ├── math_interpreter.py
-│   └── meal_time.py
-└── variables_and_functions/
-    ├── einstien.py
-    ├── faces.py
-    ├── indoor.py
-    ├── playback.py
-    └── tip_calculator.py
-```
-
-### Topics Covered
-
-| Directory | Topics |
+| Directory | Topics and example exercises |
 | --- | --- |
-| `variables_and_functions/` | Functions, string replacement, formatting, unit conversion, and basic input/output |
-| `conditionals/` | Conditional logic, comparisons, file extensions, time ranges, and arithmetic operators |
+| [`variables_and_functions/`](variables_and_functions/) | Functions, strings, formatted output, arithmetic, and user input (`faces.py`, `playback.py`, `tip_calculator.py`) |
+| [`conditionals/`](conditionals/) | Comparisons, Boolean logic, branching, and time-based conditions (`extensions.py`, `meal_time.py`, `math_interpreter.py`) |
+| [`loops/`](loops/) | Iteration, validation, and repeated input (`CamelCase.py`, `coke_machine.py`, `vanity_plates.py`) |
+
+Each `.py` file is a standalone exercise and can be run on its own.
+
+## Requirements
+
+- Python 3
+- A terminal or command prompt
+
+The exercises use Python's standard library; no third-party packages are required.
 
 ## Getting Started
 
-### Prerequisites
-
-- Python 3.x
-- A terminal or code editor
-
-### Run an Exercise
-
-Clone the repository, move into the project directory, and run any exercise with Python:
+Clone the repository and move into its directory:
 
 ```bash
 git clone https://github.com/mahtabhussainofficial/CS50_python_practice_sets.git
 cd CS50_python_practice_sets
+```
+
+Run an exercise with Python 3:
+
+```bash
 python3 conditionals/meal_time.py
 ```
 
-Most programs prompt for input directly in the terminal. Replace the example path with any `.py` file you would like to explore.
+Replace the example path with the path to any exercise. Most programs read input from the terminal.
 
-## Learning Goals
+## Learning Focus
 
-- Build confidence with Python syntax and program structure
-- Practice writing and calling functions
-- Process user input and convert values between types
-- Apply conditional logic to real-world-style problems
-- Improve readability through clear organization and formatting
+These exercises provide practice with:
 
-## Notes
+- Writing functions and organizing small programs
+- Reading and transforming user input
+- Working with strings, numbers, and formatted output
+- Applying conditional logic and loops
+- Validating input and handling common cases
 
-These exercises are intended for learning and practice. Solutions may evolve as concepts are reviewed and improved.
+## Learning Resources
 
-## Related Resources
-
-- [CS50P course homepage](https://cs50.harvard.edu/python/)
-- [CS50P documentation](https://cs50.harvard.edu/python/2022/)
+- [CS50P course](https://cs50.harvard.edu/python/)
+- [CS50P course materials](https://cs50.harvard.edu/python/2022/)
 - [Python documentation](https://docs.python.org/3/)
+
+> **Note:** This repository is a personal learning and practice project. The programs are intended for educational use and may be refined as learning continues.
