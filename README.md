@@ -1,67 +1,86 @@
 # CS50P Python Practice Sets
 
-Practice solutions and learning exercises from [CS50's Introduction to Programming with Python (CS50P)](https://cs50.harvard.edu/python/).
+A collection of hands-on Python exercises completed while learning with [CS50's Introduction to Programming with Python (CS50P)](https://cs50.harvard.edu/python/). The practice sets are organized by topic and focus on building a strong foundation in Python.
 
-This repository documents a progression through fundamental Python concepts, including variables, functions, conditionals, input handling, string manipulation, arithmetic, and formatted output.
+> **Learn by doing:** explore an exercise, run it locally, and experiment with your own changes.
 
-## Repository Structure
+## What you'll find
+
+- Short, standalone Python programs that are easy to run and study
+- Practice with functions, strings, conditionals, loops, and exceptions
+- No third-party packages required
+
+## Repository structure
 
 ```text
 .
+├── variables_and_functions/
+│   ├── einstien.py
+│   ├── faces.py
+│   ├── indoor.py
+│   ├── playback.py
+│   └── tip_calculator.py
 ├── conditionals/
 │   ├── deep_thought.py
 │   ├── extensions.py
 │   ├── home_federal_savings_bank.py
 │   ├── math_interpreter.py
 │   └── meal_time.py
-└── variables_and_functions/
-    ├── einstien.py
-    ├── faces.py
-    ├── indoor.py
-    ├── playback.py
-    └── tip_calculator.py
+├── loops/
+│   ├── CamelCase.py
+│   ├── Just_setting_up_my_twttr.py
+│   ├── coke_machine.py
+│   ├── nutritions_facts.py
+│   └── vanity_plates.py
+└── exceptions.py/
+    ├── Felipes_aqueria.py
+    ├── fuel_guage.py
+    ├── grocery_list.py
+    └── outdated.py
 ```
 
-### Topics Covered
-
-| Directory | Topics |
+| Unit | Practice |
 | --- | --- |
-| `variables_and_functions/` | Functions, string replacement, formatting, unit conversion, and basic input/output |
-| `conditionals/` | Conditional logic, comparisons, file extensions, time ranges, and arithmetic operators |
+| `variables_and_functions/` | Functions, strings, formatting, arithmetic, and input/output |
+| `conditionals/` | Comparisons, branching, Boolean logic, and conditional calculations |
+| `loops/` | Repetition, input processing, and validation |
+| `exceptions.py/` | Exception handling and related problem-solving exercises |
 
-## Getting Started
+## Get started
 
-### Prerequisites
+You'll need **Python 3** and a terminal.
 
-- Python 3.x
-- A terminal or code editor
+1. Clone the repository:
 
-### Run an Exercise
+   ```bash
+   git clone https://github.com/mahtabhussainofficial/CS50_python_practice_sets.git
+   ```
 
-Clone the repository, move into the project directory, and run any exercise with Python:
+2. Move into the project directory:
 
-```bash
-git clone https://github.com/mahtabhussainofficial/CS50_python_practice_sets.git
-cd CS50_python_practice_sets
-python3 conditionals/meal_time.py
-```
+   ```bash
+   cd CS50_python_practice_sets
+   ```
 
-Most programs prompt for input directly in the terminal. Replace the example path with any `.py` file you would like to explore.
+3. Run an exercise:
 
-## Learning Goals
+   ```bash
+   python conditionals/meal_time.py
+   ```
 
-- Build confidence with Python syntax and program structure
-- Practice writing and calling functions
-- Process user input and convert values between types
-- Apply conditional logic to real-world-style problems
-- Improve readability through clear organization and formatting
+Replace the example path with any exercise you want to try. Programs that need input will prompt for it in the terminal.
 
-## Notes
+## Learning goals
 
-These exercises are intended for learning and practice. Solutions may evolve as concepts are reviewed and improved.
+- Write and call functions with confidence
+- Work with strings, numbers, and user input
+- Use conditionals and loops to control program flow
+- Handle invalid input and common exceptions
+- Build the habit of reading, testing, and improving code
 
-## Related Resources
+## Keep learning
 
-- [CS50P course homepage](https://cs50.harvard.edu/python/)
-- [CS50P documentation](https://cs50.harvard.edu/python/2022/)
+- [CS50P course](https://cs50.harvard.edu/python/)
 - [Python documentation](https://docs.python.org/3/)
+
+These are learning exercises and may be refined as concepts are revisited. Feel free to explore different approaches and make the code your own.
