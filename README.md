@@ -25,6 +25,7 @@ The exercises provide practice with:
 | `exceptions/` | Exception handling, numeric input, and date processing |
 | `libraries/` | Python modules, third-party packages, and API examples |
 | `libraries/lecture/` | Supporting examples for modules, packages, and APIs |
+| `unit_tests/` | Pytest suites for selected exercises, organized by topic |
 
 ## Exercise guide
 
@@ -122,6 +123,7 @@ Most exercises use only Python's standard library. The following selected exerci
 | `libraries/FIGlet.py` | `pyfiglet` |
 | `libraries/lecture/packages.py` | `pyttsx3` |
 | `libraries/lecture/say.py` | `cowsay` |
+| `unit_tests/` | `pytest` (to run the test suite) |
 
 Install only the package needed for the exercise you want to run. For example:
 
@@ -130,6 +132,15 @@ python -m pip install requests
 ```
 
 The API examples also require an internet connection. No third-party package is needed to run the exercises outside this list.
+
+## Running the tests
+
+Install `pytest` if needed, then run the test suite from the repository root:
+
+```bash
+python -m pip install pytest
+python -m pytest
+```
 
 ## Suggested study workflow
 
