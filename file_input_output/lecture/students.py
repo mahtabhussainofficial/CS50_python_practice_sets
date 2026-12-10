@@ -1,4 +1,8 @@
-with open("students.csv") as file:
-    for line in file:
-        name,house = line.rstrip().split(",")
-        print(f"{name} is in {house}")
+import csv 
+
+name = input("enter your name: ")
+house = input("where is your house: ")
+
+with open("students.csv" , "a") as file :
+    writer = csv.writer(file)
+    writer.writerow([name,house])
